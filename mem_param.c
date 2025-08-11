@@ -4,7 +4,7 @@
 #include "crc32.h"
 #include "mem_param.h"
 
-#define DBG_TAG "bsp.pmsm_motor"
+#define DBG_TAG "mem_param"
 #define DBG_LVL DBG_INFO
 #include <rtdbg.h>
 
